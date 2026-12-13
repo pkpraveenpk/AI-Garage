@@ -1,0 +1,12 @@
+.venv/
+.env
+__pycache__/
+.ipynb_checkpoints/
+
+# Generated RAG data and local vector index
+/data/parsed_sections.jsonl
+/data/parsed_schedules.jsonl
+/data/chunks.jsonl
+/data/vector_index_config.json
+/chroma_db/
+streamlit_app/.streamlit/secrets.toml

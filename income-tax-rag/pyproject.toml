@@ -1,0 +1,19 @@
+[project]
+name = "income-tax-rag-app"
+version = "0.1.0"
+description = "Notebook-based RAG learning project for the Indian Income-tax Act"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf",
+    "jupyterlab",
+    "ipykernel",
+    "langchain-text-splitters>=1.2.0",
+    "sentence-transformers>=6.3.0",
+    "chromadb>=1.5.9",
+    "langchain-chroma>=1.2.0",
+    "langchain-huggingface>=1.3.0",
+    "python-dotenv>=1.2.4",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-mongodb>=0.12.1",
+]
