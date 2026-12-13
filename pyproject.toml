@@ -1,0 +1,12 @@
+[project]
+name = "weather-activity-planner"
+version = "0.1.0"
+description = "A Streamlit app that combines weather forecasts with LLM activity advice"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit",
+    "requests",
+    "python-dotenv",
+    "langchain-groq",
+    "langchain-google-genai",
+]
